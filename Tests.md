@@ -10,6 +10,11 @@ Known Vulnerabilities:
 * Bad cipher suites
 * TLS Renegotiation vulnerability
 
+TLS Extensions:
+
+* SNI
+* Next Protocol
+
 Certificates:
 
 * Check if the certificate is self-signed
